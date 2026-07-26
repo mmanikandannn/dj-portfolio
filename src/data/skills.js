@@ -4,6 +4,6 @@ const skills = [
   { name: "Creative Mixing", level: 70 },
   { name: "Track Selection", level: 82 },
   { name: "Energy Building", level: 72 },
-  { name: "Music Production", level: 35, learning: true },
+  { name: "Music Production", level: 75 },
 ];
 export default skills;
